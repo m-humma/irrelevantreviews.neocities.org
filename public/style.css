@@ -1,14 +1,6 @@
 @font-face{
   font-family: Handwriting;
-  src: url(assets/handwriting.otf);
-}
-@font-face{
-  font-family: Additional1;
-  src: url(assets/additional1.otf);
-}
-@font-face{
-  font-family: Additional2;
-  src: url(assets/additional2.otf);
+  src: url(assets/handwriting.ttf);
 }
 @font-face{
   font-family: Redacted;
@@ -88,7 +80,7 @@
 }
 :root,
 [data-font='default']{ /* Default */
-  --font: "Handwriting", "Additional2", "Additional1", "Arial", "Times New Roman";
+  --font: "Handwriting", "Arial", "Times New Roman";
 }
 [data-font='helvetica']{ /* Helvetica */
   --font: "Helvetica", "Arial", "Times New Roman";
