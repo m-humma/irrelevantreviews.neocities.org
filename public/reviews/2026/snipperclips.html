@@ -16,6 +16,11 @@
 </head>
 <body>
     <script src="/global.js"></script>
+    <div id="myModal" class="modal">
+        <span class="close" onclick="hide();">×</span>
+        <img class="modal-content" id="img01">
+        <div id="caption"></div>
+    </div>
 
     <header class="main">
         <div id="logo">
@@ -79,7 +84,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img class="img" id="main-img" src="/assets/side/directors/vian.jpg">
+                            <img onclick="modal();" alt="Director Adam Vian" class="img" id="main-img" src="/assets/side/directors/vian.jpg">
                         </td>
                     </tr>
                     <tr>
@@ -92,7 +97,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/snipperclips/gameplay.jpeg" class="img">
+                            <img onclick="modal();" alt="Screenshot of a four player level" src="/assets/side/2026/snipperclips/gameplay.jpeg" class="img">
                         </td>
                         <td>
                             Snipperclips is a puzzle-platformer, meaning you can move around and mess with your friends a bit. Okay, maybe not just a <em>bit</em>, maybe by a lot...
@@ -102,7 +107,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/snipperclips/promo-art.jpg" class="img">
+                            <img onclick="modal();" alt="Promotional artwork" src="/assets/side/2026/snipperclips/promo-art.jpg" class="img">
                         </td>
                         <td>
                             The characters you play as in-game are based off of sheets of paper. Their names are <span style="color: yellow;">Clip</span> and <span style="color: rgb(189, 15, 107);">Snip</span> respectively.
@@ -112,7 +117,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/snipperclips/newgrounds.png" class="img">
+                            <img onclick="modal();" alt="Newgrounds logo" src="/assets/side/2026/snipperclips/newgrounds.png" class="img">
                         </td>
                         <td>
                             The game studio that developed <i>Snipperclips</i>, SFB Games, originally published their games on <a href="https://www.newgrounds.com">Newgrounds</a>. Their name also went by <i>"Super Flashy Bros. Games"</i> back then, which is a very profressional name.

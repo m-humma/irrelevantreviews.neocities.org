@@ -33,6 +33,11 @@
 </head>
 <body>
     <script src="/global.js"></script>
+    <div id="myModal" class="modal">
+        <span class="close" onclick="hide();">×</span>
+        <img class="modal-content" id="img01">
+        <div id="caption"></div>
+    </div>
 
     <header class="main">
         <div id="logo">
@@ -95,7 +100,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img class="img" id="main-img" src="/assets/side/directors/takahashi.jpg">
+                            <img onclick="modal();" alt="Director Keita Takahashi" class="img" id="main-img" src="/assets/side/directors/takahashi.jpg">
                         </td>
                     </tr>
                     <tr>
@@ -109,7 +114,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/katamari-damacy/gameplay.jpg" class="img">
+                            <img onclick="modal();" alt="Screenshot of a rolling katamari ball" src="/assets/side/2026/katamari-damacy/gameplay.jpg" class="img">
                         </td>
                         <td>
                             Gameplay of the Japanese release of the game. That's one too many cows...
@@ -117,7 +122,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/katamari-damacy/cousins.jpg" class="img">
+                            <img onclick="modal();" alt="Officially licensed Katamari Damacy themed desktop wallpaper" src="/assets/side/2026/katamari-damacy/cousins.jpg" class="img">
                         </td>
                         <td>
                             Wallpaper of the Prince's cousins. As you play the game, you unlock characters known as your cousins, that you can use in a 2-player mode.
@@ -125,7 +130,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/katamari-damacy/booklet.jpg" class="img">
+                            <img onclick="modal();" alt="Booklet information for Katamari Fortissimo Damacy" src="/assets/side/2026/katamari-damacy/booklet.jpg" class="img">
                         </td>
                         <td>
                             Booklet information for <i>Katamari Fortissimo Damacy</i>, the physical release for the game's soundtrack.

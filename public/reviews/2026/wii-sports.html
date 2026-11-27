@@ -34,6 +34,11 @@
 </head>
 <body>
     <script src="/global.js"></script>
+    <div id="myModal" class="modal">
+        <span class="close" onclick="hide();">×</span>
+        <img class="modal-content" id="img01">
+        <div id="caption"></div>
+    </div>
     
     <header class="main">
         <div id="logo">
@@ -95,7 +100,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img class="img" id="main-img" src="/assets/side/directors/eguchi.webp">
+                            <img onclick="modal();" alt="Katsuya Eguchi" class="img" id="main-img" src="/assets/side/directors/eguchi.webp">
                         </td>
                     </tr>
                     <tr>
@@ -108,7 +113,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/wii-sports/baseball.webp" class="img">
+                            <img onclick="modal();" alt="Baseball" src="/assets/side/2026/wii-sports/baseball.webp" class="img">
                         </td>
                         <td>
                             Playing Baseball. I don't play baseball in real life so I don't have any witty comments to say for once.
@@ -116,7 +121,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/wii-sports/disc.webp" class="img">
+                            <img onclick="modal();" alt="NTSC-U Disc" src="/assets/side/2026/wii-sports/disc.webp" class="img">
                         </td>
                         <td>
                             The North American disc art. "Play like a Pro!" -- I was so pro that my controller flung across the room!
@@ -124,7 +129,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/wii-sports/warning.webp" class="img">
+                            <img onclick="modal();" alt="NTSC-U Warning screen" src="/assets/side/2026/wii-sports/warning.webp" class="img">
                         </td>
                         <td>
                             The warning screen that pops up upon boot so that you don't accidentally whack people in the head.

@@ -32,6 +32,11 @@
 </head>
 <body>
     <script src="/global.js"></script>
+    <div id="myModal" class="modal">
+        <span class="close" onclick="hide();">×</span>
+        <img class="modal-content" id="img01">
+        <div id="caption"></div>
+    </div>
 
     <header class="main">
         <div id="logo">
@@ -95,7 +100,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img class="img" id="main-img" src="/assets/side/directors/vian.jpg">
+                            <img onclick="modal();" alt="Director Adam Vian" class="img" id="main-img" src="/assets/side/directors/vian.jpg">
                         </td>
                     </tr>
                     <tr>
@@ -108,7 +113,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/tangle-tower/gameplay.jpg" class="img">
+                            <img onclick="modal();" alt="Fitz Fellow, the gardener" src="/assets/side/2026/tangle-tower/gameplay.jpg" class="img">
                         </td>
                         <td>
                             Dialogue with Fitz Fellow. This game has over 6,000+ lines of dialogue!
@@ -116,7 +121,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/tangle-tower/puzzle.png" class="img">
+                            <img onclick="modal();" alt="Brush puzzle" src="/assets/side/2026/tangle-tower/puzzle.png" class="img">
                         </td>
                         <td>
                             Screenshot of one of the puzzles. If you couldn't tell, this one took me a while...
@@ -124,7 +129,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/tangle-tower/family-tree.webp" class="img">
+                            <img onclick="modal();" alt="Remmington family tree" src="/assets/side/2026/tangle-tower/family-tree.webp" class="img">
                         </td>
                         <td>
                             Screenshot of the in-game family tree. Yeah, it gets really confusing at times.
@@ -132,7 +137,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/snipperclips/newgrounds.png" class="img">
+                            <img onclick="modal();" alt="Newgrounds logo" src="/assets/side/2026/snipperclips/newgrounds.png" class="img">
                         </td>
                         <td>
                             The game studio that developed <i>Tangle Tower</i>, SFB Games, originally published their games on <a href="https://www.newgrounds.com">Newgrounds</a>. Their name also went by <i>"Super Flashy Bros. Games"</i> back then, which is a very profressional name.

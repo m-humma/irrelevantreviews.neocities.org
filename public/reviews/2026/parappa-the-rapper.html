@@ -16,6 +16,11 @@
 </head>
 <body>
     <script src="/global.js"></script>
+    <div id="myModal" class="modal">
+        <span class="close" onclick="hide();">×</span>
+        <img class="modal-content" id="img01">
+        <div id="caption"></div>
+    </div>
 
     <header class="main">
         <div id="logo">
@@ -83,7 +88,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img class="img" id="main-img" src="/assets/side/directors/matsuura.jpg">
+                            <img onclick="modal();" alt="Director Masaya Matsuura" class="img" id="main-img" src="/assets/side/directors/matsuura.jpg">
                         </td>
                     </tr>
                     <tr>
@@ -96,7 +101,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img class="img" src="/assets/side/2026/parappa-the-rapper/gameplay.jpg">
+                            <img onclick="modal();" alt="Parappa and Chop Chop Master Onion dancing it out" class="img" src="/assets/side/2026/parappa-the-rapper/gameplay.jpg">
                         </td>
                         <td>
                             Gameplay in Parappa is simple. Press buttons to the beat! If you mess up, your mentors will get mad.
@@ -106,7 +111,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img class="img" src="/assets/side/2026/parappa-the-rapper/big-parappa.jpg">
+                            <img onclick="modal();" alt="Masaya Matsuura and Gabin Itou posing with Parappa" class="img" src="/assets/side/2026/parappa-the-rapper/big-parappa.jpg">
                         </td>
                         <td>
                             Masaya Matsuura and Gabin Itou seen posed with a life-sized PaRappa.

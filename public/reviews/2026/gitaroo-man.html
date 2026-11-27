@@ -34,6 +34,11 @@
 </head>
 <body>
     <script src="/global.js"></script>
+    <div id="myModal" class="modal">
+        <span class="close" onclick="hide();">×</span>
+        <img class="modal-content" id="img01">
+        <div id="caption"></div>
+    </div>
 
     <header class="main">
         <div id="logo">
@@ -89,7 +94,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img class="img" id="main-img" src="/assets/side/directors/keiichi.jpeg">
+                            <img onclick="modal();" alt="Director Keiichi Yano" class="img" id="main-img" src="/assets/side/directors/keiichi.jpeg">
                         </td>
                     </tr>
                     <tr>
@@ -101,7 +106,7 @@
                 </table>
                 <table>
                         <td>
-                            <img src="/assets/side/2026/gitaroo-man/gameplay.jpg" class="img">
+                            <img onclick="modal();" alt="Screenshot of Stage 8" src="/assets/side/2026/gitaroo-man/gameplay.jpg" class="img">
                         </td>
                         <td>
                             Fighting against Gregorio III in Stage 8. That Gitaroo sure is Man™.

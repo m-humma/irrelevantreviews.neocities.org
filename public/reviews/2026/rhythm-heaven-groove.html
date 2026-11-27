@@ -38,6 +38,11 @@
 </head>
 <body>
     <script src="/global.js"></script>
+    <div id="myModal" class="modal">
+        <span class="close" onclick="hide();">×</span>
+        <img class="modal-content" id="img01">
+        <div id="caption"></div>
+    </div>
 
     <header class="main">
         <div id="logo">
@@ -104,7 +109,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <a href="https://en.wikipedia.org/wiki/Tsunku" id="director">Tsunku♂</a> is a popular Japanese rock-band musician born in Higashiosaka, Japan. He is a former member of rock band Sharam Q, and he is mostly known for his work on
+                            <a onclick="modal();" alt="Producer Tsunku♂" href="https://en.wikipedia.org/wiki/Tsunku" id="director">Tsunku♂</a> is a popular Japanese rock-band musician born in Higashiosaka, Japan. He is a former member of rock band Sharam Q, and he is mostly known for his work on
                             the <i>Rhythm Heaven</i> series. Unortunately, in 2015, Tsunku lost his vocal cords during surgery for laryngeal cancer. Despite being mute, he still is interested in producing music.
                         </td>
                     </tr>
@@ -112,7 +117,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/rhythm-heaven-groove/gameplay.webp" class="img">
+                            <img onclick="modal();" alt="Screenshot of minigame Hoop Trundling" src="/assets/side/2026/rhythm-heaven-groove/gameplay.webp" class="img">
                         </td>
                         <td>
                             Screenshot of the single-player mingame Hoop Trundling. <i>Aa ee oo eh oh!</i>
@@ -120,7 +125,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/rhythm-heaven-groove/multiplayer.webp" alt="" class="img">
+                            <img onclick="modal();" alt="Screenshot of minigame Cake Wait" src="/assets/side/2026/rhythm-heaven-groove/multiplayer.webp" alt="" class="img">
                         </td>
                         <td>
                             Screensot of the multiplayer minigame Cake Wait.
@@ -128,7 +133,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/rhythm-heaven-groove/beatspell.jpeg" class="img">
+                            <img onclick="modal();" alt="Screenshot of side mode Beatspell" src="/assets/side/2026/rhythm-heaven-groove/beatspell.jpeg" class="img">
                         </td>
                         <td>
                             Screenshot of the side mode Beatspell. <i>Pata, pata, pon, pon!</i> Wait, wrong game...

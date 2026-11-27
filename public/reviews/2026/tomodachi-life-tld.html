@@ -33,6 +33,11 @@
 </head>
 <body>
     <script src="/global.js"></script>
+    <div id="myModal" class="modal">
+        <span class="close" onclick="hide();">×</span>
+        <img class="modal-content" id="img01">
+        <div id="caption"></div>
+    </div>
 
     <header class="main">
         <div id="logo">
@@ -95,7 +100,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img class="img" id="main-img" src="/assets/side/directors/ryutaro.png">
+                            <img onclick="modal();" alt="Director Takahashi" class="img" id="main-img" src="/assets/side/directors/ryutaro.png">
                         </td>
                     </tr>
                     <tr>
@@ -107,7 +112,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/miitopia/mii.jpg" class="img">
+                            <img onclick="modal();" alt="Nintendo Switch Mii Maker" src="/assets/side/2026/miitopia/mii.jpg" class="img">
                         </td>
                         <td>
                             Mii Maker on Switch. Miis are avatars that come pre-installed with most recent nintendo consoles. They are very silly and very neglected. Do better Nintendo.
@@ -115,7 +120,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/tomodachi-life-tld/gameplay.jpeg" class="img">
+                            <img onclick="modal();" alt="Miis out for a walk" src="/assets/side/2026/tomodachi-life-tld/gameplay.jpeg" class="img">
                         </td>
                         <td>
                             A couple of Miis walking on a sidewalk. No, I don't know these these guys are, I grabbed the image off of Wikipedia.
@@ -123,7 +128,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/tomodachi-life-tld/personalities.png" class="img">
+                            <img onclick="modal();" alt="Personality selector" src="/assets/side/2026/tomodachi-life-tld/personalities.png" class="img">
                         </td>
                         <td>
                             A screenshot of the personality selector. I know this girl, her name is <a href="https://miiwiki.org/wiki/Anne">Anne</a>. A little birdie told me. You believe me, right?
@@ -131,7 +136,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/tomodachi-life-tld/fighting.png" class="img">
+                            <img onclick="modal();" alt="Miis fighting" src="/assets/side/2026/tomodachi-life-tld/fighting.png" class="img">
                         </td>
                         <td>
                             Two Miis fighting. The little birdie, err, forgot to tell me the names of these guys. You <em>still</em> believe me, right...?

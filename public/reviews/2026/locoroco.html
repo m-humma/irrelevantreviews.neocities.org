@@ -13,6 +13,13 @@
     </style>
 </head>
 <body>
+    <script src="/global.js"></script>
+    <div id="myModal" class="modal">
+        <span class="close" onclick="hide();">×</span>
+        <img class="modal-content" id="img01">
+        <div id="caption"></div>
+    </div>
+
     <header class="main">
         <div id="logo">
             Irrelevant Reviews<br>
@@ -73,7 +80,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img class="img" id="main-img" src="/assets/side/directors/tsutomu.jpg">
+                            <img onclick="modal();" alt="Director Tstutomu Kouno" class="img" id="main-img" src="/assets/side/directors/tsutomu.jpg">
                         </td>
                     </tr>
                     <tr>
@@ -86,7 +93,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/locoroco/gameplay.jpg" class="img">
+                            <img onclick="modal();" alt="Screenshot of the first world" src="/assets/side/2026/locoroco/gameplay.jpg" class="img">
                         </td>
                         <td>
                             Tilt your planet left or right and let your little blobs bounce around! Whee-he<wbr>ee<wbr>ee<wbr>ee<wbr>ee<wbr>ee<wbr>ee<wbr>ee!
@@ -96,7 +103,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/locoroco/sketch.jpg" class="img">
+                            <img onclick="modal();" alt="Kouno's original sketch for LocoRoco" src="/assets/side/2026/locoroco/sketch.jpg" class="img">
                         </td>
                         <td>
                             Kouno originally drew his original idea for the game on his phone while waiting in a train. I know, it's beautiful.

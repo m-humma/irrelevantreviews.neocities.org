@@ -37,6 +37,11 @@
 </head>
 <body>
     <script src="/global.js"></script>
+    <div id="myModal" class="modal">
+        <span class="close" onclick="hide();">×</span>
+        <img class="modal-content" id="img01">
+        <div id="caption"></div>
+    </div>
     
     <header class="main">
         <div id="logo">
@@ -98,7 +103,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img class="img" id="main-img" src="/assets/side/directors/slaczka.jpg">
+                            <img onclick="modal();" alt="Director Jeremiah Slaczka" class="img" id="main-img" src="/assets/side/directors/slaczka.jpg">
                         </td>
                     </tr>
                     <tr>
@@ -112,7 +117,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/scribblenauts-unlimited/gameplay.png" class="img">
+                            <img onclick="modal();" alt="A S S: it stands for Awesome Scribblenauts Starite" src="/assets/side/2026/scribblenauts-unlimited/gameplay.png" class="img">
                         </td>
                         <td>
                             Screenshot of gameplay during a Starite puzzle. Don't, uh... ask what I was trying to do here. I don't remember either.

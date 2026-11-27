@@ -32,7 +32,12 @@
     </style>
 </head>
 <body>
-    <script src="/global.js"></script>`
+    <script src="/global.js"></script>
+    <div id="myModal" class="modal">
+        <span class="close" onclick="hide();">×</span>
+        <img class="modal-content" id="img01">
+        <div id="caption"></div>
+    </div>
     
     <header class="main">
         <div id="logo">
@@ -93,7 +98,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img class="img" id="main-img" src="/assets/side/directors/sakurai.jpg">
+                            <img onclick="modal();" alt="Director Masahiro Sakurai" class="img" id="main-img" src="/assets/side/directors/sakurai.jpg">
                         </td>
                     </tr>
                     <tr>
@@ -107,7 +112,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/smash-bros-brawl/gameplay.jpg" class="img">
+                            <img onclick="modal();" alt="Mario, Bowser, Kirby, and King Dedede having a brawl" src="/assets/side/2026/smash-bros-brawl/gameplay.jpg" class="img">
                         </td>
                         <td>
                             Gameplay of a regular brawl. That's gotta leave a mark!
@@ -115,7 +120,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/smash-bros-brawl/cutscene.jpg" class="img">
+                            <img onclick="modal();" alt="Ancient Minister with an army of R.O.Bs" src="/assets/side/2026/smash-bros-brawl/cutscene.jpg" class="img">
                         </td>
                         <td>
                             Cutscene of the Ancient Minister with an army of R.O.Bs. Why does he have an army? I dunno.
@@ -123,7 +128,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/smash-bros-brawl/trophy.jpg" class="img">
+                            <img onclick="modal();" alt="Samus Fighter Trophy" src="/assets/side/2026/smash-bros-brawl/trophy.jpg" class="img">
                         </td>
                         <td>
                             Fighter Trophy of Samus. She's pretty dripped out, not gonna lie.
@@ -131,7 +136,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/smash-bros-brawl/sticker.png" class="img">
+                            <img onclick="modal();" alt="Stickers being applied to a fighter" src="/assets/side/2026/smash-bros-brawl/sticker.png" class="img">
                         </td>
                         <td>
                             Stickers being applied to a fighter. No, I don't know what's going on either.
@@ -139,7 +144,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/smash-bros-brawl/magazine.jpg" class="img">
+                            <img onclick="modal();" alt="Nintendo Power issue #222" src="/assets/side/2026/smash-bros-brawl/magazine.jpg" class="img">
                         </td>
                         <td>
                             <i>Nintendo Power</i> issue #222. Something something, this review is too long and I'm too tired to write flavour text...
@@ -147,7 +152,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/smash-bros-brawl/roster.png" class="img">
+                            <img onclick="modal();" alt="Fully unlocked character roster" src="/assets/side/2026/smash-bros-brawl/roster.png" class="img">
                         </td>
                         <td>
                             The character select screen with every fighter unlocked. I can't believe they cut Dr. Mario, he was like super important to the games entire structure... (I'M BEING SARCASTIC)

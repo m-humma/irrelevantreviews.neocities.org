@@ -35,6 +35,11 @@
 </head>
 <body>
     <script src="/global.js"></script>
+    <div id="myModal" class="modal">
+        <span class="close" onclick="hide();">×</span>
+        <img class="modal-content" id="img01">
+        <div id="caption"></div>
+    </div>
     
     <header class="main">
         <div id="logo">
@@ -98,7 +103,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img class="img" id="main-img" src="/assets/side/directors/kudo.jpg">
+                            <img onclick="modal();" alt="Direction Taro Kudo" class="img" id="main-img" src="/assets/side/directors/kudo.jpg">
                         </td>
                     </tr>
                     <tr>
@@ -112,7 +117,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/paper-mario-color-splash/gameplay.jpeg" class="img">
+                            <img onclick="modal();" alt="Racially-motivated attack on flower" src="/assets/side/2026/paper-mario-color-splash/gameplay.jpeg" class="img">
                         </td>
                         <td>
                             Gameplay of Mario violently attacking a poor, innocent flower. What the frick, Nintendo? I can't believe you'd let Mario do that!
@@ -120,7 +125,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/paper-mario-color-splash/cards.png" class="img">
+                            <img onclick="modal();" alt="PISS WASHING MACHINE" src="/assets/side/2026/paper-mario-color-splash/cards.png" class="img">
                         </td>
                         <td>
                             Screenshot of the cards battle UI. Bowser will be dust with the power of my PISS COLORED WASHING MACHINE!

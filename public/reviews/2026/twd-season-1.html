@@ -36,6 +36,11 @@
 </head>
 <body>
     <script src="/global.js"></script>
+    <div id="myModal" class="modal">
+        <span class="close" onclick="hide();">×</span>
+        <img class="modal-content" id="img01">
+        <div id="caption"></div>
+    </div>
     
     <header class="main">
         <div id="logo">
@@ -104,7 +109,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img class="img" id="main-img" src="/assets/side/directors/vanaman.jpg">
+                            <img onclick="modal();" alt="Director Sean Vanaman" class="img" id="main-img" src="/assets/side/directors/vanaman.jpg">
                         </td>
                     </tr>
                     <tr>
@@ -118,7 +123,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/twd-season-1/gameplay.jpg" class="img">
+                            <img onclick="modal();" alt="Gameplay of Episode 1" src="/assets/side/2026/twd-season-1/gameplay.jpg" class="img">
                         </td>
                         <td>
                             Gameplay of the first episode. You can choose a different dialogue option depending on what button you press on your controller. 
@@ -126,7 +131,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/twd-season-1/georgia.webp" class="img">
+                            <img onclick="modal();" alt="State flag of Georgia" src="/assets/side/2026/twd-season-1/georgia.webp" class="img">
                         </td>
                         <td>
                             The game is set in early 2000's Georgia. There are references to several real life places including <a href="https://en.wikipedia.org/wiki/Macon,_Georgia">Macon</a>,

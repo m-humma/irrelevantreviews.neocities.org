@@ -37,6 +37,11 @@
 </head>
 <body>
     <script src="/global.js"></script>
+    <div id="myModal" class="modal">
+        <span class="close" onclick="hide();">×</span>
+        <img class="modal-content" id="img01">
+        <div id="caption"></div>
+    </div>
     
     <header class="main">
         <div id="logo">
@@ -98,7 +103,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img class="img" id="main-img" src="/assets/side/directors/matsuura.jpg">
+                            <img onclick="modal();" alt="Director Masaya Matsuura" class="img" id="main-img" src="/assets/side/directors/matsuura.jpg">
                         </td>
                     </tr>
                     <tr>
@@ -111,7 +116,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/parappa-the-rapper-2/gameplay.jpeg" class="img">
+                            <img onclick="modal();" alt="Forbidden yaoi" src="/assets/side/2026/parappa-the-rapper-2/gameplay.jpeg" class="img">
                         </td>
                         <td>
                             Gameplay of Stage 2, <i>Romantic Love</i>. And no, the title isn't referring to the characters on screen. <small><i>(although I wish it did...)</i></small> 
@@ -119,7 +124,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/parappa-the-rapper-2/manual.jpg" class="img">
+                            <img onclick="modal();" alt="PS2 Manual" src="/assets/side/2026/parappa-the-rapper-2/manual.jpg" class="img">
                         </td>
                         <td>
                             Page from the game's manual.

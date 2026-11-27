@@ -15,6 +15,11 @@
 </head>
 <body>
     <script src="/global.js"></script>
+    <div id="myModal" class="modal">
+        <span class="close" onclick="hide();">×</span>
+        <img class="modal-content" id="img01">
+        <div id="caption"></div>
+    </div>
 
     <header class="main">
         <div id="logo">
@@ -72,7 +77,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img class="img" id="main-img" src="/assets/side/directors/tsunku.jpg">
+                            <img onclick="modal();" alt="Producer Tsunku♂" class="img" id="main-img" src="/assets/side/directors/tsunku.jpg">
                         </td>
                     </tr>
                     <tr>
@@ -85,7 +90,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img class="img" src="/assets/side/2026/rhythm-tengoku/gameplay.png"> 
+                            <img onclick="modal();" alt="Creepy hairy onions" class="img" src="/assets/side/2026/rhythm-tengoku/gameplay.png"> 
                         </td>
                         <td>
                             Gameplay for the second stage, Rhythm Tweezers. During development, the onions were originally going to be the developers' faces!
@@ -95,7 +100,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/rhythm-tengoku/proposals.png" class="img">
+                            <img onclick="modal();" alt="A stack of papers in Japanese text" src="/assets/side/2026/rhythm-tengoku/proposals.png" class="img">
                         </td>
                         <td>
                             After Tsunku had thought of the original concept for <i>Rhythm Tengoku</i>, he sent the idea to Nintendo through the form of a project proposal.
@@ -105,7 +110,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/rhythm-tengoku/arcade.png" class="img">
+                            <img onclick="modal();" alt="Arcade cabinet" src="/assets/side/2026/rhythm-tengoku/arcade.png" class="img">
                         </td>
                         <td>
                             In 2007, Nintendo partnered with SEGA to port the game to Arcade. Yes, <em>that</em> SEGA. The Sonic one.

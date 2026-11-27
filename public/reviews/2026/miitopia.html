@@ -15,6 +15,11 @@
 </head>
 <body>
     <script src="/global.js"></script>
+    <div id="myModal" class="modal">
+        <span class="close" onclick="hide();">×</span>
+        <img class="modal-content" id="img01">
+        <div id="caption"></div>
+    </div>
     
     <header class="main">
         <div id="logo">
@@ -73,7 +78,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img class="img" id="main-img" src="/assets/side/directors/ito.png">
+                            <img onclick="modal();" alt="Director Yuichiro Ito" class="img" id="main-img" src="/assets/side/directors/ito.png">
                         </td>
                     </tr>
                     <tr>
@@ -86,7 +91,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img class="img" src="/assets/side/2026/miitopia/cutscene.png">
+                            <img onclick="modal();" alt='"How good are you in a fight?", says the Dark Lord' class="img" src="/assets/side/2026/miitopia/cutscene.png">
                         </td>
                         <td>
                             Cutscene of one of the first encounters with the Dark Lord. Yeah, I know, this game is really weird.
@@ -96,7 +101,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/miitopia/gameplay.png" class="img">
+                            <img onclick="modal();" alt="Relationship graph" src="/assets/side/2026/miitopia/gameplay.png" class="img">
                         </td>
                         <td>
                             Screenshot of a battle on the Switch version. Notice the graph for relationship statuses at the top right.
@@ -105,7 +110,7 @@
                 </table>
                 <table>
                     <td>
-                        <img src="/assets/side/2026/miitopia/mii.jpg" class="img">
+                        <img onclick="modal();" alt="Nintendo Switch Mii Maker" src="/assets/side/2026/miitopia/mii.jpg" class="img">
                     </td>
                     <td>
                         Mii Maker on Switch. Miis are avatars that come pre-installed with most recent nintendo consoles. They are very silly and very neglected.

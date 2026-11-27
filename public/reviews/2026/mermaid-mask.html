@@ -33,6 +33,11 @@
 </head>
 <body>
     <script src="/global.js"></script>
+    <div id="myModal" class="modal">
+        <span class="close" onclick="hide();">×</span>
+        <img class="modal-content" id="img01">
+        <div id="caption"></div>
+    </div>
 
     <header class="main">
         <div id="logo">
@@ -96,7 +101,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img class="img" id="main-img" src="/assets/side/directors/vian.jpg">
+                            <img onclick="modal();" alt="Director Adam Vian" class="img" id="main-img" src="/assets/side/directors/vian.jpg">
                         </td>
                     </tr>
                     <tr>
@@ -109,7 +114,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/mermaid-mask/submarine.png" class="img">
+                            <img onclick="modal();" alt="The Mortuga Submarine" src="/assets/side/2026/mermaid-mask/submarine.png" class="img">
                         </td>
                         <td>
                             The titular Mortuga Submarine, as seen in all of its 3-dimensional glory.
@@ -117,7 +122,7 @@
                     </tr>
                     <tr>
                         <td>
-                            <img src="/assets/side/2026/mermaid-mask/case-file.jpg" class="img">
+                            <img onclick="modal();" alt="The case file as seen in-game" src="/assets/side/2026/mermaid-mask/case-file.jpg" class="img">
                         </td>
                         <td>
                             Examining the Case File. Being honest, I don't think I <em>ever</em> used this in-game.
