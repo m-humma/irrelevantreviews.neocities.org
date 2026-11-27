@@ -494,7 +494,7 @@ summary:hover{
   top: 15px;
   right: 35px;
   color: var(--accent);
-  font-size: 40px;
+  font-size: 100px;
   font-weight: bold;
   transition: 0.3s;
 }
