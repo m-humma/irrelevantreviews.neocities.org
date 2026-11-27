@@ -6,18 +6,6 @@ function spoiler(no){
     document.getElementById("spoiler" + no).style.cursor="text";
 }
 
-function hide(){
-  document.getElementById("myModal").style.display="none"
-}
-
-function modal(){
-  document.getElementById("myModal").style.display="block"
-  document.getElementById("img01").src=event.currentTarget.src
-  document.getElementById("caption").innerHTML=event.currentTarget.alt
-}
-
-images.onclick = function(){modal();}
-
 // random review function
 const reviews = ["2026/rhythm-tengoku", "2026/locoroco", "2026/parappa-the-rapper", "2026/miitopia", "2026/snipperclips",
                "2026/smash-bros-brawl", "2026/katamari-damacy", "2026/gitaroo-man", "2026/tangle-tower", "2026/tomodachi-life-tld",
@@ -90,3 +78,14 @@ function switchFont(font) {
 
 const font = loadFont()
 setFont(font)
+
+// modal 
+function hide(){
+  document.getElementById("myModal").style.display="none"
+}
+
+function modal(){
+  document.getElementById("myModal").style.display="block"
+  document.getElementById("img01").src=event.currentTarget.src
+  document.getElementById("caption").innerHTML=event.currentTarget.alt
+}
