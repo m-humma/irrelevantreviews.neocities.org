@@ -89,7 +89,7 @@
                 <table>
                     <tr>
                         <td>
-                            <img class="img" id="main-img" src="/assets/side/directors">
+                            <img onclick="modal();" class="img" id="main-img" src="/assets/side/directors">
                         </td>
                     </tr>
                     <tr>
