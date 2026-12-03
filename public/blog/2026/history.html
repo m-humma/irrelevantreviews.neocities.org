@@ -9,6 +9,11 @@
 </head>
 <body>
     <script src="/global.js"></script>
+    <div id="myModal" class="modal">
+        <span class="close" onclick="hide();">×</span>
+        <img class="modal-content" id="img01">
+        <div id="caption"></div>
+    </div>
     
     <header class="main">
         <div id="logo">
@@ -42,7 +47,7 @@
             on how this site even came to be. It, uh, <em>kinda</em> makes sense. Doesn't it? <small>(Please say it does...)</small>
         </p><br>
         
-        <img class="blog-img" src="/assets/blog/2026/programming.png" style="width: 40%;" alt="A screenshot of the site in Visual Studio Code">
+        <img onclick="modal();" class="blog-img" src="/assets/blog/2026/programming.png" style="width: 40%;" alt="A screenshot of the site in Visual Studio Code">
 
         <p>
             This isn't actually my first website on neocities. I used to have an old one. I made it to practice my HTML and CSS skills. Will I share this site? No. <em>Never</em>. But just know it's

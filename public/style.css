@@ -534,6 +534,7 @@ summary:hover{
   border: 5px var(--border) solid;
   float: right;
   margin: 10px;
+  cursor: pointer;
 }
 .warning{
   border: 5px var(--border) solid;
