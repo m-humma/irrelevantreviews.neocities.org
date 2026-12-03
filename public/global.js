@@ -22,9 +22,12 @@ function self(){
     window.alert("My source? Well, I made it myself! With a box of scraps in a cave!")
 }
 
-// mature icon
+// icons
 function mature(topics){
     window.alert("This review mentions a few topics that can make some people uncomfortable. These topics include: " + topics + ".")
+}
+function remaster(game){
+  window.alert("This is a review of a games's remaster, meaning there may be some differences between the version the review is referring to and the original version of the game.\n\nThis review covers the remaster: " + game)
 }
 
 // themes
