@@ -31,7 +31,7 @@
   --spoiler: rgb(20, 20, 20);
   --selection-text: gold;
   --selection-background: rgb(55, 0, 92);
-  --icon: url(/assets/icon/default/old-search.jpg);
+  --search-icon: url(/assets/icon/default/old-search.jpg);
 }
 [data-theme='dark']{ /* Dark */
   --background: rgb(53, 53, 53); 
@@ -52,7 +52,7 @@
   --spoiler: rgb(216, 216, 216);
   --selection-text: rgb(236, 236, 236);
   --selection-background: rgb(0, 0, 189);
-  --icon: url(/assets/icon/dark/old-search.jpg);
+  --search-icon: url(/assets/icon/dark/old-search.jpg);
 }
 [data-theme='light']{ /* Light */
   --background: rgb(27, 27, 27); 
@@ -76,7 +76,7 @@
   --scrollbar-1: blueviolet;
   --scrollbar-2: rgb(126, 126, 126);
   --scrollbar-background: rgb(27, 27, 27);
-  --icon: url(/assets/icon/light/old-search.jpg);
+  --search-icon: url(/assets/icon/light/old-search.jpg);
 }
 :root,
 [data-font='default']{ /* Default */
@@ -204,7 +204,7 @@ input{
   font-size: 0.9em;
   margin: 2px;
   padding: 5px;
-  background-image: var(--icon);
+  background-image: var(--search-icon);
   background-size: 36px;
   background-repeat: no-repeat;
   padding-left: 40px;
