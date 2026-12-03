@@ -27,7 +27,7 @@
     <link rel="icon" type="image/x-icon" href="/assets/favicon.png">
 </head>
 <body>
-    <script src="/global.js"></script>>
+    <script src="/global.js"></script>
     <div id="myModal" class="modal">
         <span class="close" onclick="hide();">×</span>
         <img class="modal-content" id="img01">
