@@ -90,5 +90,6 @@ function hide(){
 function modal(){
   document.getElementById("myModal").style.display="block"
   document.getElementById("img01").src=event.currentTarget.src
+  document.getElementById("modalLink").href=event.currentTarget.src
   document.getElementById("caption").innerHTML=event.currentTarget.alt
 }
