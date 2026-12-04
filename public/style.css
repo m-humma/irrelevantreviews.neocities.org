@@ -135,12 +135,11 @@ h3{
 a{
   color: var(--link);
   text-decoration: none;
-
-  img:hover{
-    transform: scale(1.2);
-    z-index: 999;
-    transition: 0.2s;
-  }
+}
+.img:hover, a img:hover{
+  transform: scale(1.07);
+  z-index: 999;
+  transition: 0.2s;
 }
 a:hover{
   text-decoration: underline;
