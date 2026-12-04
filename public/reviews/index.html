@@ -139,7 +139,7 @@
             <center>
                 <input style="background-image: var(--icon-game);" type="text" id="input2" onkeyup="search(2)" placeholder="Search by game..." title="Type in a game or DLC title">
                 <input style="background-image: var(--icon-platform);" type="text" id="input5" onkeyup="search(5)" placeholder="Search by platform..." title="Type in a console/platform&#10;&#10;Supported platforms: 3DS, Arcade, GBA, Mobile, Ouya, PC, PS1, PS2, PS3, PS4, PS5, PSP, PS Vita, Switch, Switch 2, Wii, Xbox 360, Xbox One, Xbox Series X|S">
-                <input style="background-image: var(--icon-genre);" type="text" id="input6" onkeyup="search(6)" placeholder="Search by genre..." title="Type in a genre&#10;&#10;Supported Genres: Action, Adventure, Fighting, Interactive movie, Platform, Point-and-Click, Puzzle, Rhythm, Role-playing, Sandbox, Simulation, Sports">
+                <input style="background-image: var(--icon-genre);" type="text" id="input6" onkeyup="search(6)" placeholder="Search by genre..." title="Type in a genre&#10;&#10;Supported Genres: Action, Adventure, Fighting, Interactive movie, Platformer, Point-and-Click, Puzzle, Rhythm, Role-playing, Sandbox, Simulation, Sports">
                 <details style="margin-top: 10px;">
                     <summary>Advanced search options...</summary>
                     <div style="margin-top: 5px;">
@@ -163,7 +163,7 @@
             <hr>
             <div id="container">
                 <table id="mainTable">
-                    <tr>
+                    <tr> <!-- top row -->
                         <th>#</th>
                         <th>Rating</th>
                         <th id="game">Game</th>
@@ -198,7 +198,10 @@
                                 <span class="hidden">Treadmillasaurus Rex</span>
                             </a>
                         </td>
-                        <td>Wonderful Elephant, Armor Games</td>
+                        <td>
+                            Wonderful Elephant, Armor Games
+                            <span class="hidden">Armour Games</span>
+                        </td>
                         <td>2023</td>
                         <td>PC</td>
                         <td>Platformer, Puzzle</td>
@@ -215,7 +218,10 @@
                                 Endacopia
                             </a>
                         </td>
-                        <td>Andyl4nd <span class="hidden">Andyland</span></td>
+                        <td>
+                            Andyl4nd
+                            <span class="hidden">Andyland</span>
+                        </td>
                         <td>2026</td>
                         <td>PC</td>
                         <td>Adventure, Point-and-Click</td>
@@ -271,7 +277,7 @@
                         <td>Japan Studio</td>
                         <td>2006</td>
                         <td>PSP, PS4, Mobile</td>
-                        <td>Platform, Puzzle</td>
+                        <td>Platformer, Puzzle</td>
                         <td><i>LocoRoco</i></td>
                     </tr>
                     <tr> <!-- The Mermaid Mask -->
@@ -285,7 +291,10 @@
                                 The Mermaid Mask
                             </a>
                         </td>
-                        <td>SFB Games</td>
+                        <td>
+                            SFB Games
+                            <span class="hidden">The Super Flash Bros.</span>
+                        </td>
                         <td>2026</td>
                         <td>PC, Switch, Switch 2, PS5</td>
                         <td>Puzzle, Adventure, Point-and-Click</td>
@@ -302,7 +311,11 @@
                                 Miitopia
                             </a>
                         </td>
-                        <td>Nintendo SPD</td>
+                        <td>
+                            Nintendo SPD
+                            <span class="hidden">Nintendo Software Planning & Development</span>
+                            <span class="hidden">Nintendo Software Planning and Development</span>
+                        </td>
                         <td>2016</td>
                         <td>3DS, Switch</td>
                         <td>Action, Adventure, Role-Playing</td>
@@ -327,7 +340,10 @@
                         <td>2016</td>
                         <td>Wii U</td>
                         <td>Action, Adventure, Role-Playing</td>
-                        <td><i>Paper Mario</i></td>
+                        <td>
+                            <i>Paper Mario</i>
+                            <span class="hidden">Super Mario</span>
+                        </td>
                     </tr>
                     <tr> <!-- Parappa the Rapper -->
                         <td>3</td>
@@ -349,11 +365,17 @@
                                 <span class="hidden">PTR1</span>
                             </a>
                         </td>
-                        <td>NanaOn-Sha</td>
+                        <td>
+                            NanaOn-Sha
+                            <span class="hidden">NanaOnSha</span>
+                        </td>
                         <td>1996</td>
                         <td>PS1, PSP, PS4</td>
                         <td>Rhythm</td>
-                        <td><i>Parappa the Rapper</i></td>
+                        <td>
+                            <i>Parappa the Rapper</i>
+                            <span class="hidden">PTR</span>
+                        </td>
                     </tr>
                     <tr> <!-- Parappa the Rapper 2 -->
                         <td>14</td>
@@ -367,11 +389,17 @@
                                 <span class="hidden">PTR2</span>
                             </a>
                         </td>
-                        <td>NanaOn-Sha</td>
+                        <td>
+                            NanaOn-Sha
+                            <span class="hidden">NanaOnSha</span>
+                        </td>
                         <td>2001</td>
                         <td>PS2, PS4</td>
                         <td>Rhythm</td>
-                        <td><i>Parappa the Rapper</i></td>
+                        <td>
+                            <i>Parappa the Rapper</i>
+                            <span class="hidden">PTR</span>
+                        </td>
                     </tr>
                     <tr> <!-- Rhythm Heaven Groove -->
                         <td>12</td>
@@ -383,14 +411,25 @@
                                 <img src="/assets/boxart/rhythm-heaven-groove.jpg"><br>
                                 Rhythm Heaven Groove
                                 <span class="hidden">Rhythm Paradise Groove</span>
+                                <span class="hidden">Rhythm Heaven Miracle Stars</span>
+                                <span class="hidden">Rhythm Heaven: Miracle Stars</span>
                                 <span class="hidden">RHG</span>
                             </a>
                         </td>
-                        <td>Nintendo EPD</td>
+                        <td>
+                            Nintendo EPD
+                            <span class="hidden">Nintendo Entertainment Planning & Development</span>
+                            <span class="hidden">Nintendo Entertainment Planning and Development</span>
+                        </td>
                         <td>2026</td>
                         <td>Switch</td>
                         <td>Rhythm</td>
-                        <td><i>Rhythm Heaven</i> <span class="hidden">Rhythm Paradise</span></td>
+                        <td>
+                            <i>Rhythm Heaven</i>
+                            <span class="hidden">Rhythm Paradise</span>
+                            <span class="hidden">Rhythm World</span>
+                            <span class="hidden">Rhythm Tengoku</span>
+                        </td>
                     </tr>
                     <tr> <!-- Rhythm Tengoku -->
                         <td>1</td>
@@ -402,13 +441,23 @@
                                 <img src="/assets/boxart/tengoku.jpg"><br>
                                 Rhythm Tengoku
                                 <span class="hidden">Rhythm Heaven Silver</span>
+                                <span class="hidden">Rhythm Heaven Advance</span>
                             </a>
                         </td>
-                        <td>Nintendo SPD, J.P. Room</td>
+                        <td>
+                            Nintendo SPD, J.P. Room
+                            <span class="hidden">Nintendo Software Planning & Development</span>
+                            <span class="hidden">Nintendo Software Planning and Development</span>
+                        </td>
                         <td>2006</td>
                         <td>GBA, Arcade</td>
                         <td>Rhythm</td>
-                        <td><i>Rhythm Heaven</i> <span class="hidden">Rhythm Paradise</span></td>
+                        <td>
+                            <i>Rhythm Heaven</i>
+                            <span class="hidden">Rhythm Paradise</span>
+                            <span class="hidden">Rhythm World</span>
+                            <span class="hidden">Rhythm Tengoku</span>
+                        </td>
                     </tr>
                     <tr> <!-- Scribblenauts Unlimited -->
                         <td>16</td>
@@ -440,7 +489,10 @@
                                 <span class="hidden">Snipperclips Cut It Out Together</span>
                             </a>
                         </td>
-                        <td>SFB Games</td>
+                        <td>
+                            SFB Games
+                            <span class="hidden">The Super Flashy Bros.</span>
+                        </td>
                         <td>2017</td>
                         <td>Switch</td>
                         <td>Puzzle</td>
@@ -461,11 +513,18 @@
                                 <span class="hidden">SSBB</span>
                             </a>
                         </td>
-                        <td>Sora Ltd.</td>
+                        <td>
+                            Sora Ltd.
+                            <span class="hidden">Sora Limited</span>
+                        </td>
                         <td>2008</td>
                         <td>Wii</td>
-                        <td>Fighting, Platform</td>
-                        <td><i>Super Smash Bros. <span class="hidden">Super Smash Brothers</span></i></td>
+                        <td>Fighting, Platformer</td>
+                        <td>
+                            <i>Super Smash Bros.</i>
+                            <span class="hidden">Super Smash Brothers</span>
+                            <span class="hidden">SSB</span>
+                        </td>
                     </tr>
                     <tr> <!-- Tangle Tower -->
                         <td>9</td>
@@ -478,7 +537,10 @@
                                 Tangle Tower
                             </a>
                         </td>
-                        <td>SFB Games</td>
+                        <td>
+                            SFB Games
+                            <span class="hidden">The Super Flashy Bros.</span>
+                        </td>
                         <td>2019</td>
                         <td>PC, Switch, PS4, Xbox One, Mobile</td>
                         <td>Puzzle, Adventure, Point-and-Click</td>
@@ -498,11 +560,18 @@
                                 <span class="hidden">TLLTD</span>
                             </a>
                         </td>
-                        <td>Nintendo EPD</td>
+                        <td>
+                            Nintendo EPD
+                            <span class="hidden">Nintendo Entertainment Planning & Development</span>
+                            <span class="hidden">Nintendo Entertainment Planning and Development</span>
+                        </td>
                         <td>2026</td>
                         <td>Switch</td>
                         <td>Simulation</td>
-                        <td><i>Tomodachi</i></td>
+                        <td>
+                            <i>Tomodachi</i>
+                            <span class="hidden">Tomodachi Life</span>
+                        </td>
                     </tr>
                     <tr> <!-- Uncanny Cat Golf -->
                         <td>18</td>
@@ -516,7 +585,10 @@
                                 <span class="hidden">UCG</span>
                             </a>
                         </td>
-                        <td>SH2K, Canny Crew</td>
+                        <td>
+                            SH2K, Canny Crew
+                            <span class="hidden">SlappyHappy2000</span>
+                        </td>
                         <td>2026</td>
                         <td>PC</td>
                         <td>Sport, Puzzle</td>
@@ -567,11 +639,17 @@
                                 <span class="hidden">TWDGSO</span>
                             </a>
                         </td>
-                        <td>Telltale Games</td>
+                        <td>
+                            Telltale Games
+                            <span class="hidden">TTG</span>
+                        </td>
                         <td>2012</td>
                         <td>Switch, PS3, PS4, PS Vita, Xbox One, Xbox 360, Ouya, PC, Mobile</td>
                         <td>Adventure, Interactive movie, Point-and-Click</td>
-                        <td><i>The Walking Dead</i></td>
+                        <td>
+                            <i>The Walking Dead</i>
+                            <span class="hidden">TWDG</span>
+                        </td>
                     </tr>
                     <tr> <!-- The Walking Dead: Season Two -->
                         <td>21</td>
@@ -613,11 +691,17 @@
                                 <span class="hidden">TWDGST</span>
                             </a>
                         </td>
-                        <td>Telltale Games</td>
+                        <td>
+                            Telltale Games
+                            <span class="hidden">TTG</span>
+                        </td>
                         <td>2012</td>
                         <td>Switch, PS3, PS4, PS Vita, Xbox One, Xbox 360, Ouya, PC, Mobile</td>
                         <td>Adventure, Interactive movie, Point-and-Click</td>
-                        <td><i>The Walking Dead</i></td>
+                        <td>
+                            <i>The Walking Dead</i>
+                            <span class="hidden">TWDG</span>
+                        </td>
                     </tr>
                     <tr> <!-- We Love Katamari -->
                         <td>13</td>
