@@ -166,7 +166,6 @@ hr{
 }
 blockquote{
   border-left: 10px var(--accent) solid;
-  margin-right: 10px;
   padding: 10px;
   font-style: italic;
   background-color: var(--main-light);
