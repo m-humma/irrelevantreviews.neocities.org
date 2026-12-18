@@ -461,7 +461,7 @@ summary:hover{
   height: 45%;
 }
 #img01{
-  border: 5px var(--border) solid !important;
+  border: 5px var(--accent-dark) solid !important;
 }
 
 /* Caption of Modal Image */
