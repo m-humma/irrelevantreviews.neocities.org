@@ -98,8 +98,14 @@
   --font: "OpenDyslexic", "Arial", "Times New Roman";
   zoom: 70%;
   letter-spacing: -3pt;
-  header{
+  header, footer{
     letter-spacing: 0 !important;
+  }
+  #logo{
+    font-size: 7.5vw !important;
+  }
+  footer{
+    font-size: 22px !important;
   }
   h1, h2, h3, h4, h5, h6{
     letter-spacing: -8px;
