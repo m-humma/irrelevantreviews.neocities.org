@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+    # NOTE FOR SELF -- Hamza @ IRRELEVANT REVIEWS
+        ----------------------------------------------
+        |                 CHECKLIST                  |
+        ----------------------------------------------
+        |   Title                            |   Y   |
+        |   Side Info                        |   Y   |
+        |   Table of Contents                |   Y   |
+        |   Images and Sources               |   Y   |
+        |   Main review                      |   Y   |
+        |   Rating Score                     |   Y   |
+        |   Age ratings and platform         |   Y   |
+        |   Date and Number                  |   Y   |
+        |   Reviews page and Home            |   N   |
+        |   Update genres searchbox          |   Y   |
+        |   Update global.js                 |   N   |
+        |   Backloggd                        |   N   |
+        ----------------------------------------------
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Walking Dead: Michonne</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.png">
+</head>
+<body>
+    <script src="/global.js"></script>
+    <div id="myModal" class="modal">
+        <span class="close" onclick="hide();">×</span>
+        <a target="_blank" id="modalLink">
+            <img class="modal-content" id="img01">
+        </a>
+        <div id="caption"></div>
+    </div>
+    
+    <header class="main">
+        <div id="logo">
+            Irrelevant Reviews<br>
+        </div>
+        <div id="subtext">
+            <small>
+                Game reviews nobody asked for
+            </small>
+        </div>
+    </header>
+
+    <nav class="main">
+        <center style="font-style: italic;">
+            <a href="/index.html">Home</a> •
+            <a href="/reviews/index.html">Reviews</a> •
+            <a href="/sitemap.html">More</a>
+        </center>
+    </nav>
+
+    <section id="body">
+        <aside class="main" id="side">
+            <center>
+                <img alt="Cover art" onclick="modal();" src="/assets/boxart/twd-michonne.jpg">
+                <br>
+                <span id="title">
+                    The Walking Dead: Michonne
+                </span>
+                <hr>
+            </center>
+            <div id="stats">
+                <span>Developers:</span> Telltale Games<br>
+                <span>Initial Release:</span> 2016<br>
+                <span>Platform:</span> PC, PS3, PS4, Xbox One, Xbox 360, Mobile<br>
+                <span>Genre:</span> Adventure, Interactive movie, Point-and-Click<br>
+                <span>Series:</span> <i>The Walking Dead</i>
+            </div>
+            <hr>
+            <div id="toc">
+                <h3>Table of Contents</h3>
+                <span>1.</span> <a href="#1">Synopsis</a><br>
+                <span>2.</span> <a href="#2">Art</a><br>
+                <span>3.</span> <a href="#3">Gameplay</a><br>
+                <div class="dec">
+                    <span>3.1</span> <a href="#3.1">Story</a><br>
+                    <span>3.2</span> <a href="#3.2">Depictions of Grief</a><br>
+                </div>
+                <span>4.</span> <a href="#4">Music</a><br>
+                <span>5.</span> <a href="#5">Verdict</a><br>
+            </div>
+            <hr>
+            <center>
+                <span id="rating" class="perfect">10</span>/10<br>
+                <i>Perfect</i>
+            </center>
+            <hr>
+            <div id="img-container">
+                <table>
+                    <tr>
+                        <td>
+                            <img onclick="modal();" alt="Director Sean Vanaman" class="img" id="main-img" src="/assets/side/directors/vanaman.jpg">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a id="director" href="https://en.wikipedia.org/wiki/Sean_Vanaman">Sean Vanaman</a> is an Irish-American game designer, writer, and podcaster. He was born in
+                            <a href="https://en.wikipedia.org/wiki/Cork_(city)">Cork, Ireland</a>. He is most known for his work on <i>The Walking Dead</i> video game series. He also founded
+                            <a href="https://en.wikipedia.org/wiki/Campo_Santo_(company)">Campo Santo</a>, the company that produced <i>Firewatch</i>.
+                        </td>
+                    </tr>
+                </table>
+                <table>
+                    <tr>
+                        <td>
+                            <img onclick="modal();" src="/assets/side/2026/twd-michonne/gameplay.webp" alt="Screenshot of Episode 3" class="img">
+                        </td>
+                        <td>
+                            Gameplay of Episode 3. MICHONNE yOU Gotta MOOOVEE!!
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <img onclick="modal();" src="/assets/side/2026/twd-michonne/comic.jpg" alt="Michonne's debut in Issue #19" class="img">
+                        </td>
+                        <td>
+                            Michonne's debut in the ninteenth comic issue. The game was designed to fill in the gap during the time-skip in the comic's storyline.
+                        </td>
+                    </tr>
+                </table>
+                <table id="sources">
+                    <tr>
+                        <td>
+                            <a href="https://en.wikipedia.org/wiki/File:The_walking_dead_michonne_cover.jpg">C</a> •
+                            <a href="https://en.wikipedia.org/wiki/File:Sean_Vanaman_cropped.jpg">1</a> •
+                            <a href="https://www.reddit.com/r/TheWalkingDeadGame/comments/1as7imu/recently_finished_the_michonne_game_and_really">2</a> •
+                            <a href="https://en.wikipedia.org/wiki/File:Michonne2_(Comics).jpg">3</a>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </aside>
+
+        <main class="main" id="review">
+            <a class="icon-container" onclick="mature('Mentioning of attempted suicide');">
+                <img class="icon" src="/assets/icon/mature.png" title="Mature topics - Click to learn more" alt="❌">
+            </a>
+
+            <h1 id="1">Synopsis</h1>
+            <p>
+                <span class="game-title">The Walking Dead: Michonne</span> is the first and only spinoff to the <a href="https://en.wikipedia.org/wiki/The_Walking_Dead_(franchise)#Video_games"><i>The Walking Dead</i> video game franchise</a>, releasing throughout the early parts
+                of 2016. The game strays away from the current storyline of the series and instead focuses on <a href="https://en.wikipedia.org/wiki/Michonne">Michonne</a>, a character who first debuted in issues 126 and 139 of the <a href="https://en.wikipedia.org/wiki/The_Walking_Dead_(comic_book)">comic book series</a>. The game only
+                features three episodes as opposed to the usual five that were in seasons <a href="twd-season-1.html">one</a> and <a href="twd-season-2.html">two</a>. For a run-time so short, the game still manages to pack a large amount of meaningful content. The game has
+                a huge emphasis and character development and consequences for your actions similar of that shown in earlier installments.
+            </p><br>
+
+            <h1 id="2">Art</h1>
+
+            <iframe src="https://www.youtube.com/embed/EPBBLvgFIkM"></iframe>
+
+            <p>
+                Somehow, the art direction for every <i>The Walking Dead</i> game gets better than the last. The art direction, like every other game, is gorgeous. It's an extremely nice stylised realistic look that's hard to replicate. Not only that, but the UI has gotten a huge boost too.
+                The UX is at an all-time high for the series and the episode banners and game menus are made superbly. The UI is almost never boring to look at.
+            </p><br>
+            
+            <h1 id="3">Gameplay</h1>
+            <h3 id="3.1">Story</h3>
+            <p>
+                For the first and only time in the series, this game has no mentions of any other characters from earlier seasons, being entirely self-contained. You could play <i>Michonne</i> without having to play the prior of its two predecessors very easily. For a spin-off, I think was
+                probably the best course of action. It helps the storyline feel fresh and lets the game explore scenarios and plot points that wouldn't have worked in a mainline game. The game, as mentioned before, focuses on Michonne, a <a href="https://en.wikipedia.org/wiki/Katana">Katana</a>-wielding
+                former lawyer with an ambiguous past. The main storyline follows her journey after she's kidnapped and held hostage after she had found temporary residence with a crew of sailors, and having to deal with the survivor's guilt she has for her two deceased daughters that died
+                near the beginning of the apocolypse. It plotline is incredibly intriguing, and always has you at the edge of your seat. Out of all the games so far in the series, <i>Michonne</i> has been the one I was most invested in.
+            </p>
+
+            <blockquote>
+                "Telltale having done such an amazing job with all of the other Walking Dead video games I just thought it would be a really great oppurtunity to do a chapter in the Telltale Saga that focused on one of the characters in the comic books and also kind of told the story of a big chunk of her life
+                that's missing in the comics."<br><br>
+
+                <div>
+                    —Robert Kirkman, on <a href="https://www.youtube.com/watch?v=mkvhYMyJlaU">The Walking Dead: Michonne - Robert Kirkman Interview</a>
+                </div>
+            </blockquote><br>
+
+            <h3 id="3.2">Depictions of Grief</h3>
+            <p>
+                <i>The Walking Dead: Michonne</i> does an incredibly job at realistically depicting grief and refusing to let go. Major spoilers: <span id="spoiler1" onclick="spoiler(1);">One of the characters, named Samantha, has her brother and father killed in what is probably the span of just a few days. This
+                is obviously devastating for her. It isn't any better that she has major survivor's guilt for her brother who died on a journey that was <em>her</em> idea. Multiple times she absolutely refuses to let go of them, growing extremely irrational around those still around her. She refuses to believe that
+                her brother is actually dead, and had an incredibly hard time leaving him behind.</span> These events are just executed so realistically it's hard to watch at times. It's hard to not feel bad for her, and even even harder to not feel happy when her mental state finally recovers a bit.
+            </p>
+            <p>
+                Then, you have Michonne. As mentioned before she has loads of survivor's guilt for her daughters, affecting her so much to the point where she has dreams and hallucinations of them, making them literally impossible to escape. The guilt gets so bad that she goes as far to (spoilers and TW) <span id="spoiler2" onclick="spoiler(2);">
+                try and kill herself with a bullet in the head.</span> It takes the entire game for her to leave them behind, and even by the end she's still not entirely let go. This game has such an eloquent way of writing and depicting such complicated human emotions it's impossible not to praise it. And the final sequence where (<em>MAJOR</em> spoilers)
+                <span id="spoiler3" onclick="spoiler(3);">she has to choose whether not to leave or stay with her children in the fire</span> is done so, so amazingly.
+            </p><br>
+
+            <h1 id="4">Music</h1>
+            <p>
+                The main music tracks in <i>Michonne</i> are similar of that to its predecessors. A collection of ambient and action tracks, with a few proper traditional tracks too. The lyrical tracks in <i>Michonne</i> are great, by far the best in the series. It's such a pleasure to listen to.
+            </p>
+
+            <center>
+                <audio controls src="https://file.garden/aq4rNt54Rv_YhH87/music/twd-michonne.mp3"></audio><br>
+                <span class="audio-subtext">
+                    Gun In My Hand (Opening Credits) -
+                    <a href="https://downloads.khinsider.com/game-soundtracks/album/the-walking-dead-michonne-gamerip-2016">
+                        downloads.khinsider.com
+                    </a>
+                </span>
+            </center><br>
+
+            <h1 id="5">Verdict</h1>
+            <p>
+                <i>The Walking Dead: Michonne</i> is an amazing exploration of Michonne's past and backstory that was left unanswered in the comic book series. It explores topic that would've been impossible to add into a mainline game, and sets out what achieves to do perfectly. Instant <span class="perfect">10/10</span>.
+            </p>
+
+            <hr>
+            🛈 Reviewed on PC
+            <img src="/assets/age-rating/pegi/18.png" class="age-rating">
+            <img src="/assets/age-rating/cero/z.png" class="age-rating">
+            <img src="/assets/age-rating/esrb/m.png" class="age-rating">
+        </main>
+    </section>
+
+    <footer class="main" id="footer">
+        <a href="https://neocities.org/site/irrelevantreviews">Irrelevant Reviews</a> | 
+        Powered by <a href="https://neocities.org/">Neocities</a><br>
+        <i>Written on 19/Dec/2026 | #24</i>
+    </footer>
+    <hr id="nothing">
+</body>
+</html>
