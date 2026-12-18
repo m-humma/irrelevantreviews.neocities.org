@@ -175,6 +175,9 @@ iframe{
 audio{
   margin-top: 10px;
 }
+img{
+  color: var(--accent-dark);
+}
 th, td{
   border: 3px var(--border) solid;
   background-color: var(--main-light);
