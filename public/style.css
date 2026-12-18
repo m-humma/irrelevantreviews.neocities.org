@@ -53,6 +53,12 @@
   --selection-text: rgb(236, 236, 236);
   --selection-background: rgb(0, 0, 189);
   --search-icon: url(/assets/icon/dark/old-search.jpg);
+  .horrendous{
+    color: rgb(223, 0, 0) !important;
+  }
+  .bad{
+    color: rgb(255, 68, 68) !important;
+  }
   .amazing{
     color: rgb(0, 134, 0) !important;
   }
