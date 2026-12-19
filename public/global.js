@@ -1,7 +1,7 @@
 // spoiler function
 function spoiler(no){
-    document.getElementById("spoiler" + no).style.fontFamily='"Handwriting"';
-    document.getElementById("spoiler" + no).style.color="darkred";
+    document.getElementById("spoiler" + no).style.fontFamily="var(--font)";
+    document.getElementById("spoiler" + no).style.color="red";
     document.getElementById("spoiler" + no).style.backgroundColor="rgba(0, 0, 0, 0)";
     document.getElementById("spoiler" + no).style.cursor="text";
 }
