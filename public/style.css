@@ -10,6 +10,10 @@
   font-family: OpenDyslexic;
   src: url(assets/opendyslexic.otf);
 }
+@font-face {
+  font-family: CourierNewLocal;
+  src: url(assets/couriernew.ttf);
+}
 
 :root,
 [data-theme='default']{ /* Default */
@@ -306,7 +310,7 @@ summary:hover{
 #logo{
   font-style: italic;
   font-weight: bold;
-  font-family: 'Courier New', Courier, monospace;
+  font-family: 'Courier New', "CourierNewLocal", Courier, monospace;
   text-align: center;
   font-size: 5vw;
   text-shadow: 0 0 2vw var(--logo-shadow);
