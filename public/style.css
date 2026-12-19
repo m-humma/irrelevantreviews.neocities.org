@@ -156,7 +156,7 @@ a{
   text-decoration: none;
 }
 .img:hover, a img:hover{
-  transform: scale(1.07);
+  transform: scale(1.2);
   z-index: 999;
   transition: 0.2s;
 }
