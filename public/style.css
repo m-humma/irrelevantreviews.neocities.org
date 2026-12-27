@@ -363,7 +363,7 @@ summary:hover{
   }
   #title{
     color: var(--accent);
-    font-style: italic;
+    font-size: 1.1em;
   }
   #stats{
     margin-left: 10px;
