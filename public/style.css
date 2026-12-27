@@ -480,7 +480,11 @@ summary:hover{
 .modal-content {
   margin: auto;
   display: block;
-  height: 45%;
+  width: 70%;
+  max-width: 500px;
+}
+.modal-content:hover{
+  transform: scale(1,1);
 }
 #img01{
   border: 5px var(--accent-dark) solid !important;
