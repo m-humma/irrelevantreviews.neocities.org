@@ -357,6 +357,7 @@ summary:hover{
     width: 300px;
     border: 7px var(--border) solid;
     margin-bottom: 2px;
+    cursor: pointer;
   }
   span{
     color: var(--accent);
