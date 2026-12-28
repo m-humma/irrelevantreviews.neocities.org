@@ -29,6 +29,9 @@ function mature(topics){
 function remaster(game){
   window.alert("This is a review of a games's remaster, meaning there may be some differences between the version the review is referring to and the original version of the game.\n\nThis review covers the remaster: " + game)
 }
+function emulated(emulator, platform){
+  window.alert("This game was played on an emulator. The emulator used was " + emulator + " for " + platform + ".")
+}
 
 // themes
 function switchTheme(theme) {
