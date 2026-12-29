@@ -114,6 +114,28 @@
   h1, h2, h3, h4, h5, h6{
     letter-spacing: -8px;
   }
+  #settings{
+    button{
+        height: 50px !important;
+    }
+  }
+}
+
+#settings{
+  center{
+    background-color: var(--main-light);
+    padding: 5px;
+    padding-bottom: 0;
+  }
+  p{
+    background-color: var(--main-lighter);
+    padding: 5px;
+  }
+  button{
+    height: 40px;
+    margin-top: 0;
+    margin-bottom: 3px;
+  }
 }
 
 /* html::-webkit-scrollbar{
@@ -539,6 +561,51 @@ summary:hover{
   cursor: pointer;
 }
 
+#settingsBtn{
+  color: var(--accent);
+  background-color: var(--main-light);
+  border: 5px var(--border) solid;
+  position: sticky;
+  position: fixed;
+  right: 0;
+  top: 0;
+  margin: 5px;
+  cursor: pointer;
+  text-align: center;
+  z-index: 99;
+  width: fit-content;
+  float: right;
+  font-variant-emoji: text;
+  font-size: 1.7em;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-right: 9px;
+  padding-left: 9px;
+  user-select: none;
+
+  #settings{
+    padding: 10px;
+
+    span{
+      font-size: 0.7em;
+    }
+  }
+  details:not([open]) > summary{
+    list-style-type: none;
+  }
+  details[open] > summary {
+    list-style-type: 'Settings ';
+  }
+  summary:hover{
+    text-decoration: none;
+    font-style: normal;
+  }
+}
+#settingsBtn:hover{
+  background-color: var(--main);
+  transition: 0.22s;
+}
+
 #signature{
   color: var(--accent);
   float: right;
@@ -590,8 +657,8 @@ summary:hover{
 
 @media(max-width: 1290px){
   /* for phones */
-  a img:hover{
-    transform: scale(1.0);
+  a img:hover, .img:hover{
+    transform: scale(1.0) !important;
     z-index: auto;
   }
 
