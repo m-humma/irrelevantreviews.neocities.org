@@ -59,28 +59,6 @@
             </center>
         </details>
     </div>
-    <div id="settingsBtn" onclick="settingsModal();">
-        <details>
-            <summary alt="Settings" title="Settings">&#x2699<br></summary>
-            <center id="settings">
-            <p>
-                <span style="color: var(--accent);">Theme:</span><br>
-                <button onClick="switchTheme('default')">Default</button>
-                <button onClick="switchTheme('dark')">Accessible Dark</button>
-                <button onClick="switchTheme('light')">Accessible Light</button>
-            </p>
-            <p>
-                <span style="color: var(--accent);">Font:</span><br>
-                <button style="font-family: 'Handwriting';" onClick="switchFont('default')">Default</button>
-                <button style="font-family: 'Helvetica';" onClick="switchFont('helvetica')">Helvetica</button>
-                <button style="font-family: 'OpenDyslexic'; font-size: 0.4em;" onClick="switchFont('opendyslexic')">OpenDyslexic</button>
-            </p>
-            <p>
-                <button onclick="switchTheme('default'); switchFont('default')">Restore to Default</button>
-            </p>
-            </center>
-        </details>
-    </div>
     <div id="myModal" class="modal">
         <span class="close" onclick="hide();">×</span>
         <a target="_blank" id="modalLink">
