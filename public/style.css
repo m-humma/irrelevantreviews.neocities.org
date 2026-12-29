@@ -601,10 +601,6 @@ summary:hover{
     font-style: normal;
   }
 }
-#settingsBtn:hover{
-  background-color: var(--main);
-  transition: 0.22s;
-}
 
 #signature{
   color: var(--accent);
