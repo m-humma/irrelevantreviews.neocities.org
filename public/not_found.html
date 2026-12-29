@@ -5,9 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PNF404</title>
     <style>
+      :root,
+      [data-theme='default'], [data-theme='light']{ /* Default/Light */
+        --background: white;
+        --text: black;
+        --border: black;
+      }
+      [data-theme='dark']{ /* Dark */
+        --background: rgb(48, 48, 48);
+        --text: white;
+        --border: white;
+      }
+
       body{
         text-align: center;
         background-image: url(/assets/checkerboard.png);
+        background-color: var(--background);
+        color: var(--text);
       }
       h1{
         font-size: 50px;
@@ -18,7 +32,7 @@
       }
       img{
         width: 50vw;
-        border: 5px black solid;
+        border: 5px var(--border) solid;
       }
       button{
         margin: 2px;
@@ -29,6 +43,7 @@
     </style>
   </head>
   <body>
+    <script src="global.js"></script>
     <img src="/assets/error.jpg" alt="Wow, an image not loading on a 404 page? How ironic.">
     <h1>Error 404 -- Page Not Found</h1><hr>
     <p>The content you are trying to find has either been moved, deleted, or just doesn't exist.<br>
