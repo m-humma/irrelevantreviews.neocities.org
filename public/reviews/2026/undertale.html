@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+    # NOTE FOR SELF -- Hamza @ IRRELEVANT REVIEWS
+        ----------------------------------------------
+        |                 CHECKLIST                  |
+        ----------------------------------------------
+        |   Title                            |   Y   |
+        |   Side Info                        |   Y   |
+        |   Table of Contents                |   Y   |
+        |   Images and Sources               |   Y   |
+        |   Main review                      |   Y   |
+        |   Rating Score                     |   Y   |
+        |   Age ratings and platform         |   Y   |
+        |   Date and Number                  |   Y   |
+        |   Reviews page and Home            |   Y   |
+        |   Update genres searchbox          |   Y   |
+        |   Update global.js                 |   Y   |
+        |   Backloggd                        |   N   |
+        ----------------------------------------------
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNDERTALE</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.png">
+</head>
+<body>
+    <script src="/global.js"></script>
+    <div id="settingsBtn" onclick="settingsModal();">
+        <details>
+            <summary alt="Settings" title="Settings">&#x2699<br></summary>
+            <center id="settings">
+            <noscript style="font-size: 0.7em;">
+                    You have JavaScript disabled, so settings and other features such as spoiler tags and search boxes will not work.
+                    Please enable it if you want to utilise these features.
+            </noscript>
+                <noscript style="font-size: 0.7em;">
+                    You have JavaScript disabled, so settings and other features such as spoiler tags and search boxes will not work.
+                    Please enable it if you want to utilise these features.
+                </noscript>
+                <p>
+                    <span style="color: var(--accent);">Theme:</span><br>
+                    <button onClick="switchTheme('default')">Default</button>
+                    <button onClick="switchTheme('dark')">Accessible Dark</button>
+                    <button onClick="switchTheme('light')">Accessible Light</button>
+                </p>
+                <p>
+                    <span style="color: var(--accent);">Font:</span><br>
+                    <button style="font-family: 'Handwriting';" onClick="switchFont('default')">Default</button>
+                    <button style="font-family: 'Helvetica';" onClick="switchFont('helvetica')">Helvetica</button>
+                    <button style="font-family: 'OpenDyslexic'; font-size: 0.4em;" onClick="switchFont('opendyslexic')">OpenDyslexic</button>
+                </p>
+                <p>
+                    <button onclick="switchTheme('default'); switchFont('default')">Restore to Default</button>
+                </p>
+                <small>Click the gear to close</small>
+            </center>
+        </details>
+    </div>
+    <div id="myModal" class="modal">
+        <span class="close" onclick="hide();">×</span>
+        <a target="_blank" id="modalLink">
+            <img class="modal-content" id="img01">
+        </a>
+        <div id="caption"></div>
+    </div>
+    
+    <header class="main">
+        <div id="logo">
+            Irrelevant Reviews<br>
+        </div>
+        <div id="subtext">
+            <small>
+                Game reviews nobody asked for
+            </small>
+        </div>
+    </header>
+
+    <nav class="main">
+        <center style="font-style: italic;">
+            <a href="/index.html">Home</a> •
+            <a href="/reviews/index.html">Reviews</a> •
+            <a href="/sitemap.html">More</a>
+        </center>
+    </nav>
+
+    <section id="body">
+        <aside class="main" id="side">
+            <center>
+                <img class="coverArt" alt="Cover art" onclick="modal();" src="/assets/boxart/undertale.jpg">
+                <br>
+                <span id="title">
+                    UNDERTALE
+                </span>
+                <hr>
+            </center>
+            <div id="stats">
+                <span>Developers:</span> Toby Fox<br>
+                <span>Initial Release:</span> 2015<br>
+                <span>Platform:</span> Switch, PS4, PS Vita, Xbox One, PC<br>
+                <span>Genre:</span> Role-playing, Shoot 'em Up<br>
+                <span>Series:</span> <i>Undertale</i>
+            </div>
+            <hr>
+            <div id="toc">
+                <h3>Table of Contents</h3>
+                <span>1.</span> <a href="#1">Synopsis</a><br>
+                <span>2.</span> <a href="#2">Art</a><br>
+                <span>3.</span> <a href="#3">Gameplay</a><br>
+                <div class="dec">
+                    <span>3.1</span> <a href="#3.1">Battle System</a><br>
+                    <span>3.2</span> <a href="#3.2">Story and Characters</a><br>
+                    <span>3.3</span> <a href="#3.3">Meta-Commentary</a><br>
+                </div>
+                <span>4.</span> <a href="#4">Music</a><br>
+                <span>5.</span> <a href="#5">Verdict</a><br>
+            </div>
+            <hr>
+            <center>
+                <span id="rating" class="perfect">10</span>/10<br>
+                <i>Perfect</i>
+            </center>
+            <hr>
+            <div id="img-container">
+                <table>
+                    <tr>
+                        <td>
+                            <img onclick="modal();" class="img" id="main-img" alt="Director Toby Fox" src="/assets/side/directors/fox.jpg">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a id="director" href="https://en.wikipedia.org/wiki/Toby_Fox">Toby Fox</a> is an American game designer and composer born in <a href="https://en.wikipedia.org/wiki/Manchester,_New_Hampshire">Manchester, New Hampshire</a>.
+                            He is mostly known for his work on <i>Undertale</i> and <i>Deltarune</i>. His work is
+                            praised globally and he is considered to be one of the most influencial game developers in the indie scene. He is also a dog. The image isn't a drawing,
+                            he actually looks like that.
+                        </td>
+                    </tr>
+                </table>
+                <table>
+                    <tr>
+                        <td>
+                            <img onclick="modal();" src="/assets/side/2026/undertale/gameplay.png" alt="Fighting against Toriel" class="img">
+                        </td>
+                        <td>
+                            You are the <span style="color: red;">SOUL</span>, and you dodge the enemy's attacks through shimmying your way out of trouble.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <img onclick="modal();" src="/assets/side/2026/undertale/deltarune.webp" alt="Deltarune logo" class="img">
+                        </td>
+                        <td>
+                            <i>Deltarune</i> is another one of Toby's works closely tied to <i>Undertale</i>. It was his original vision of the game. <i>Deltarune</i> has been in ongoing development since 2018, with a total of 7 seven planned chapters.
+                        </td>
+                    </tr>
+                </table>
+                <table id="sources">
+                    <tr>
+                        <td>
+                            <a href="https://backloggd.com/games/undertale/">C</a> •
+                            <a href="https://www.teepublic.com/t-shirt/426013-undertale-annoying-dog">1</a> •
+                            <a href="https://en.wikipedia.org/wiki/File:Undertale_Combat_Example.png">2</a>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </aside>
+
+        <main class="main" id="review">
+            <a class="icon-container" href="/featured.html">
+                <img class="icon" src="/assets/icon/featured.png" title="Featured game - Click to learn more" alt="⭐">
+            </a>
+            <h1 id="1">Synopsis</h1>
+            <p>
+                <span class="game-title">Undertale</span>, stylised as UNDERTALE, is a <a href="https://en.wikipedia.org/wiki/Bullet_hell">bullet hell</a> role-playing game created and developed by <a href="https://en.wikipedia.org/wiki/Toby_Fox">Toby Fox</a>
+                and having its art directed by <a href="https://en.wikipedia.org/wiki/Temmie_Chang">Temmie Chang</a>. <i>Undertale</i> is widely regarded as one of the best indie games ever made. And it's for good reason! <i>Undertale</i> is an incredibly influencial and integral
+                part of the identity of indie gaming industry. It serves as an inspriation for an unsurmountable amount of projects. <i>Undertale</i> is known for it's main mechanic of giving the player the choice between sparing or killing enemies. It's a twist on the classic <a href="https://en.wikipedia.org/wiki/JRPG">JRPG</a>
+                gameplay mechanic of killing enemies for experience and loot, which leads to an over-arching theme of meta-commentary on the player's actions and the relationship between the user's role as a player and <i>Undertale's</i> role as a video game, while
+                still managing to tackle other deeper themes.
+            </p><br>
+
+            <h1 id="2">Art</h1>
+
+            <iframe src="https://www.youtube.com/embed/1Hojv0m3TqA"></iframe>
+
+            <p>
+                <i>Undertale's</i> art is, to be light, not the <em>"best"</em> at times. The sprites are hastily made and the game isn't exactly the most polished looking, but the game still manages to find beauty in things other than the visuals. The game doesn't <em>need</em> good
+                visuals to be great, and I think that the fact <i>Undertale</i> managed to win so many people's hearts (mine included) while looking like... well, <em>that</em> is a testament to how brilliant all the other aspects of the game have been made. It's not <em>all</em> bad, though. The
+                promotional art is gorgeous and some of the sequences that are particularly important to the story have a considerable boost in quality art-wise.
+            </p><br>
+
+            <h1 id="3">Gameplay</h1>
+            <h3 id="3.1">Battle System</h3>
+            <p>
+                <i>Undertale's</i> battle system is something special. It's a really fun and unique system that I've failed to find in other games. As mentioned before, <i>Undertale</i> is a <a href="https://en.wikipedia.org/wiki/Bullet_hell">bullet hell</a>. A bullet hell is a game where the player
+                usually has to dodge and maneuver through an onslaught of bullets or projectiles. Undertale takes the basic formula of this idea and utilises it in its enemy encounters. You control your <span style="color: red">♥︎</span>SOUL, a red heart, and you move it around the enemy's attacks. It is an incredibly fun and just simply amazing gameplay loop,
+                and I've failed to find a game that replicates the feeling just as how it comes in <i>Undertale</i>. You can choose to kill or spare enemies. Killing enemies is arguably easier, since all you need to do is slash the opponent enough times,
+                but <i>Undertale</i> is a master at making you care about its characters, and so naturally you don't <em>want</em> to brutally massacre everyone. You need to meet certain specifications before you can spare them, since you're still battling after all. This is done by acting, which lets
+                you talk or act with the opponent. It's almost like a puzzle, since you need to act a certain way to get the enemy to trust you enough to spare them. This is just, to put it simply, genius. It flips traditional RPG standards onto its head and turns the experience into a game of morals
+                that judges you for your choices.
+            </p><br>
+
+            <h3 id="3.2">Story and Characters</h3>
+            <p>
+                As mentioned before, <i>Undertale</i> has mastered the art of making you care about its characters, even when they aren't in the main storyline. <i>Undertale</i> makes you very, and I mean very guilty for killing people, especially in the Genocide route, which is something I'll get to in a second.
+                All of the characters are incredibly unique and loveable in their own way, and the game is just generally incredibly written, exploring themes of loss, forgiveness, and just love in general. Even all these years later, <i>Undertale's</i> story still resonates with a lot of people. No amount of text
+                in this review could ever do this game justice.
+            </p><br>
+
+            <h3 id="3.3">Meta-Commentary</h3>
+
+            <iframe src="https://www.youtube.com/embed/9Kt2f5Lw21I"></iframe>
+
+            <p>
+                <i>Undertale</i> is a very meta game, as in, it's extremely self aware of the fact that it's a video game. Multiple characters know how to things that would normally be fourth-wall breaking. It's never out-right said in the game, but it is heavily implied. <i>Undertale</i> has a heavy emphasis on consequences
+                and how they affect the world around you. Some players accidentally kill one of the first characters they meet very early in the game, which prompts them to restart their save and replay the game. But one of the characters, the one who appears almost immediately after starting a new game, will call you out for it.
+                He mocks you, and he keeps reminding you of what you did. Even if the game lets you carry on, it still reminds you that it never forgets your actions, and they are <em>irreversible</em>. There are so many well-crafted and surreal examples of meta-commentary and self-awareness in <i>Undertale</i>, that it's practically
+                impossible to list them out here. But this is just a fraction of the nuance that the game can display.
+            </p><br>
+
+            <h1 id="4">Music</h1>
+            <p>
+                Oh my god, where the hell do I even start? <i>Undertale's</i> music is just masterclass and it is frankly impossible to describe how well made all of the soundtrack is. Some of the pieces are impactful and carefully strung together, while others are calm and soothing. Orchestras have performed these songs. Yes,
+                <a href="https://www.undertalesymphony.com/"><em>ACTUAL</em> orchestras!</a> This isn't an exaggeration, this is award-winning stuff! I unfortunately don't have enough space to fit ten songs onto the page, so you just have to promise me you'll listen to it in your time, okay? <small><i>(It's worth it, I swear!)</i></small>
+            </p>
+
+            <center>
+                <audio controls src="https://file.garden/aq4rNt54Rv_YhH87/music/undertale.mp3"></audio><br>
+                <span class="audio-subtext">
+                    Death By Glamour -
+                    <a href="https://www.youtube.com/watch?v=qeDIZCc6Cyo">www.youtube.com</a>
+                </span>
+            </center><br>
+
+            <h1 id="5">Verdict</h1>
+            <p>
+                <i>Undertale</i> is an absolutely phenomenal experience of a video game and it deserves all of the endless praise that it gets. I cannot express into words how well made this game is. I don't even have to say it, <span class="perfect">10/10</span>.
+            </p>
+
+            <hr>
+            🛈 Reviewed on Switch
+            <img src="/assets/age-rating/pegi/12.png" class="age-rating">
+            <img src="/assets/age-rating/cero/b.png" class="age-rating">
+            <img src="/assets/age-rating/esrb/e10.png" class="age-rating">
+        </main>
+    </section>
+
+    <footer class="main" id="footer">
+        <a href="https://neocities.org/site/irrelevantreviews">Irrelevant Reviews</a> | 
+        Powered by <a href="https://neocities.org/">Neocities</a><br>
+        <i>Written on 31/Dec/2026 | #25</i>
+    </footer>
+    <hr id="nothing">
+</body>
+</html>
