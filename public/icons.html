@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Icons</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.png">
+    <style>
+        img{
+            width: 100px;
+        }
+        .imageTd{
+            color: var(--accent);
+        }
+    </style>
+</head>
+<body>
+    <script src="/global.js"></script>
+    <div id="settingsBtn">
+        <details>
+            <summary alt="Settings" title="Settings">&#x2699<br></summary>
+            <center id="settings">
+            <noscript style="font-size: 0.7em;">
+                    You have JavaScript disabled, so settings and other features such as spoiler tags and search boxes will not work.
+                    Please enable it if you want to utilise these features.
+            </noscript>
+                <p>
+                    <span style="color: var(--accent);">Theme:</span><br>
+                    <button onClick="switchTheme('default')">Default</button>
+                    <button onClick="switchTheme('dark')">Accessible Dark</button>
+                    <button onClick="switchTheme('light')">Accessible Light</button>
+                </p>
+                <p>
+                <span style="color: var(--accent);">Font:</span><br>
+                    <button style="font-family: 'Handwriting';" onClick="switchFont('default')">Default</button>
+                    <button style="font-family: 'Helvetica';" onClick="switchFont('helvetica')">Helvetica</button>
+                    <button style="font-family: 'OpenDyslexic'; font-size: 0.4em;" onClick="switchFont('opendyslexic')">OpenDyslexic</button>
+                </p>
+                <p>
+                    <button onclick="switchTheme('default'); switchFont('default')">Restore to Default</button>
+                </p>
+                <small>Click the gear to close</small>
+            </center>
+        </details>
+    </div>
+    
+    <header class="main">
+        <div id="logo">
+            Irrelevant Reviews<br>
+        </div>
+        <div id="subtext">
+            <small>
+                Game reviews nobody asked for
+            </small>
+        </div>
+    </header>
+
+    <nav class="main">
+        <center style="font-style: italic;">
+            <a href="/index.html">Home</a> •
+            <a href="/reviews/index.html">Reviews</a> •
+            <a href="/sitemap.html">More</a>
+        </center>
+    </nav>
+
+    <main class="main">
+        <h1>Icons</h1>
+        <p>
+            Sometimes in my reviews, you'll see a few icons in the top-right corner of the container. Clicking on them will give you some footnotes and information about the review that would've been annoying
+            to incorporate to the actual body of the article. You can learn what they all mean here:
+        </p>
+
+        <table>
+            <tr>
+                <td class="imageTd">
+                    <img src="assets/icon/emulated.png" alt="☐"><br>
+                    Emulated
+                </td>
+                <td>
+                    The reviewed game was originally played on an emulator. An <a href="https://en.wikipedia.org/wiki/Emulator">emulator</a> is a program that allows the user to play games on a platform that is different to
+                    the one the game was originally intended to be played on.
+                </td>
+            </tr>
+            <tr>
+                <td class="imageTd">
+                    <img src="assets/icon/featured.png" alt="⭐"><br>
+                    Featured
+                </td>
+                <td>
+                    The best of the best. Reviews with this icon are the reviews of my favourite games. If you were to play any game I've reviewed, these
+                    are my best recommendations! <a href="featured.html">(More info)</a>
+                </td>
+            </tr>
+            <tr>
+                <td class="imageTd">
+                    <img src="assets/icon/mature.png" alt="❌"><br>
+                    Mature
+                </td>
+                <td>
+                    This review contains content that some people could find uncomfortable. It's like a trigger warning. Games that are
+                    mature don't automatically get this icon, the review has to actually <em>talk</em> about the mature themes for it to be marked.
+                </td>
+            </tr>
+            <tr>
+                <td class="imageTd">
+                    <img src="assets/icon/remaster.png" alt="✨"><br>
+                    Remaster
+                </td>
+                <td>
+                    The reviewed game was a remaster of a pre-existing game, meaning there may be differences between the original release of the game and the
+                    version of the game the review is talking about.
+                </td>
+            </tr>
+            <tr>
+                <td class="imageTd">
+                    <img src="assets/icon/translated.png" alt="あA"><br>
+                    Translated
+                </td>
+                <td>
+                    The reviewed game is not available in a langauge that I know, so a fan translation was used. A <a href="https://en.wikipedia.org/wiki/Fan_translation_of_video_games">fan translation</a>
+                    is an unoffical translation of a game made by the fans of that game, usually through a modded version or patch.
+                </td>
+            </tr>
+        </table>
+    </main>
+
+    <footer class="main" id="footer">
+        <a href="https://neocities.org/site/irrelevantreviews">Irrelevant Reviews</a> | 
+        Powered by <a href="https://neocities.org/">Neocities</a><br>
+    </footer>
+    <hr id="nothing">
+</body>
+</html>
