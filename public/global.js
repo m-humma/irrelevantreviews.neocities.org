@@ -30,7 +30,10 @@ function remaster(game){
   window.alert("This is a review of a games's remaster, meaning there may be some differences between the version the review is referring to and the original version of the game.\n\nThis review covers the remaster: " + game)
 }
 function emulated(emulator, platform){
-  window.alert("This game was played on an emulator. The emulator used was " + emulator + " for " + platform + ".")
+  window.alert("This game was played on an emulator.\n\nUsed emulator: " + emulator + " for " + platform + ".")
+}
+function translated(lang1, lang2, name){
+  window.alert("This game was only available in " + lang1 + ", meaning an unoffical " + lang2 + " fan translation was used in the making of this review.\n\nUsed hack: " + name + ".")
 }
 
 // themes
