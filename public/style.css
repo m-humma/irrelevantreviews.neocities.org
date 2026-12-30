@@ -567,8 +567,8 @@ summary:hover{
   border: 5px var(--border) solid;
   position: sticky;
   position: fixed;
-  left: 0;
-  top: 0;
+  right: 0;
+  bottom: 0;
   margin: 5px;
   cursor: pointer;
   text-align: center;
